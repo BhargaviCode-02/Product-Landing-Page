@@ -12,5 +12,4 @@ Testimonials and customer feedback section
 
 Footer with social media links
 
-## The goal of this project is to 
-# design and develop a responsive product landing page that effectively showcases a product, engages visitors, and drives conversions through clear calls to action.
+## The goal of this project is to design and develop a responsive product landing page that effectively showcases a product, engages visitors, and drives conversions through clear calls to action.
